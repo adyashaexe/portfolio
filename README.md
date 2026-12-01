@@ -1,4 +1,4 @@
-# Adyasha — Portfolio
+# Adyasha - Portfolio
 
 <p align="center">
   <a href="https://portfolio-mu-sandy-12.vercel.app/">
